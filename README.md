@@ -6,11 +6,11 @@ I combine experimental characterisation and numerical modelling to investigate p
 
 ## Research interests
 
-- Powder technology, particle mechanics, powder flowability and spreadability
 - Additive manufacturing, including powder bed fusion and binder jetting
 - Materials science, physical metallurgy and materials processing
 - Computational modelling and simulation using DEM, FEM and CFD
 - Model calibration, validation and scientific data analysis
+- Powder technology, particle mechanics, powder flowability and spreadability
 
 ## Research tools
 
